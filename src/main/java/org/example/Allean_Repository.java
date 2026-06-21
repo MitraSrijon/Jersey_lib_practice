@@ -10,8 +10,11 @@ public class Allean_Repository {
     Connection con = null;
     List<Allean> alleans = new ArrayList<>();
 
+
+    // Creating the connection with database inside the constructor
     public Allean_Repository(){
 
+        //initializing the connection tto database
         String url = "jdbc:mysql://localhost:3306/AllenRepository";
         String uname = "root";
         String passd = "G7@kP4#z";
